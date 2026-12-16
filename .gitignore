@@ -1,0 +1,5 @@
+# Licensed data and Stata outputs never go in this repository
+*.dta
+*.log
+*.smcl
+*.csv.csv
